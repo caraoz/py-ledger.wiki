@@ -1,5 +1,5 @@
 # About
-This project is a general accounting general ledger written for Python 3. The program should accept basic journal entries stored to a file and the program should be able to spit out financial statements for it. The final goal of this program is to properly treat accounts as per Kieso's Intermediate Accounting 15th Ed. textboook.
+This project is a general accounting general ledger written for Python 3. The program should accept basic journal entries stored to a file and the program should be able to spit out financial statements for it. The final goal of this program is to properly treat accounts as per Kieso's Intermediate Accounting 15th Ed. textboook. The end product should be GAAP compliant.
 
 For example: Cash and cash equivalents should first be treated in the main Cash account but eventually find a way to report for cash equivalents.
 
